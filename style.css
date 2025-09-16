@@ -1,0 +1,60 @@
+body {
+    font-family: Verdana, sans-serif;
+    font-size: 25;
+    background-color: rgba(194, 248, 255, 0.682);
+}
+
+IMG {/* This is section styles the image for the practice 1 page */
+    max-width: 50%;
+    height: auto; 
+    border: 10px solid #000000;
+}
+
+a {
+    color: rgb(0, 0, 0);
+    text-decoration: none; /* Removes the underline */
+    gap: 10px;
+}
+
+a:hover {
+  background-color: lightgray;
+  color: black;
+  cursor: pointer; /* Changes cursor to a pointer on hover */
+}
+
+header 
+{
+    position:sticky;
+    text-align: center; 
+    background-color: white;
+    border-radius: 25px;
+    width: 100%; /* Spans the full width of the viewport */
+    padding: 10px;
+}
+
+main 
+{
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+    margin: 0 auto;
+    width: 1100px;
+    padding: 30px;
+}
+
+button
+{
+    padding: 10px;
+    background-color: lightcyan;
+    font-size: 14;
+}
+
+button:hover
+{
+    background-color: rgb(115, 255, 255);
+}
+
+.center-text
+{
+    text-align: center;
+}
